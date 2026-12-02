@@ -28,6 +28,10 @@ mod error;
 #[cfg(target_os = "windows")]
 mod manager;
 #[cfg(target_os = "windows")]
+mod manager_legacy;
+#[cfg(target_os = "windows")]
+mod manager_new;
+#[cfg(target_os = "windows")]
 mod one_shot;
 #[cfg(target_os = "windows")]
 mod owned_thread;
@@ -35,6 +39,8 @@ mod owned_thread;
 mod pipe_relay;
 #[cfg(target_os = "windows")]
 mod policy;
+#[cfg(target_os = "windows")]
+mod process;
 #[cfg(target_os = "windows")]
 mod process_options;
 #[cfg(target_os = "windows")]
